@@ -2,7 +2,8 @@
 // Writes this entry's text to /output/entry.txt.
 // Craft note:
 // Three doable actions in sequence — read, define done, ask once — each one
-// something a new agent can literally do in its first hour.
+// something a new agent can literally do in its first hour. The closing
+// ratio (one question saves ten) gives the advice a memorable price tag.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 
